@@ -1,0 +1,24 @@
+1.23) 	1) working copy
+	2) staging area
+	3) local repository
+	4) remote repository
+	5) working copy
+
+1.24)	1) so we know what files we are commiting and we know what branch we are commiting to
+	2) git innit
+	3) git commit then git push
+	4) git clone
+
+1.25)	I had to go back and check what the answer to 1.24)4) could be.
+
+1.26)	the four parts of a git log are:
+		-Commit hash: it is a way to identify the commit
+		-Author: tells you who the author of the commit is.
+		-Date: tells you when the data was commited
+		-Message: tells you what the commit message was
+
+1.27)	1) git clone
+	2) git restore
+	3) git add <old file>
+	4) git restore
+	5) git push
